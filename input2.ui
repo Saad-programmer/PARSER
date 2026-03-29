@@ -1,0 +1,8 @@
+<window title="My App" width="500" height="400">
+    <vbox spacing="10" margin="20">
+        <label text="Welcome" color="#3498db" style="bold"/>
+        <button label="Click Me" bg-color="blue" signal="clicked:on_button_click"/>
+        <entry text="Hello World" signal="changed:on_entry_text_changed"/>
+        
+    </vbox>
+</window>

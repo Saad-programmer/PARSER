@@ -1,0 +1,48 @@
+<window title="GTK3 UI Demo" width="800" height="600" bg-color="#2c3e50" resizable="true" opacity="0.95">
+    <vbox spacing="10" margin="20" bg-color="#34495e">
+
+        <headerbar title="GTK3 Demo" sub-title="UI Framework" close-button-show="true" decoration-layout="menu:minimize,maximize,close"/>
+
+        <hbox spacing="5" margin="10" bg-color="#2c3e50">
+            <button label="OK" bg-color="#2ecc71" size="100,40" signal="clicked:on_button_click"/>
+            <button label="Cancel" bg-color="#e74c3c" size="100,40" signal="clicked:on_button_click"/>
+            <toggle label="Toggle Me" active="false" active-color="#3498db" inactive-color="#95a5a6"/>
+            <check label="Check Me" active="true" signal="toggled:on_check_toggled"/>
+        </hbox>
+
+        <label text="Welcome to GTK3 UI Framework" color="#ecf0f1" style="bold" font="Arial" size="24,12" position="center"/>
+
+        <progress fraction="0.5" text="Loading..." width="300" height="20" pulse="false" orientation="horizontal"/>
+
+        <spinner text="Processing..." active="true" width="200" height="30"/>
+
+        <image file="path/to/image.png" width="200" height="150" radius="10" position="center"/>
+
+        <hbox spacing="10" margin="5">
+            <radio label="Option 1" active="true" signal="toggled:on_radio_toggled"/>
+            <radio label="Option 2" active="false" signal="toggled:on_radio_toggled"/>
+            <radio label="Option 3" active="false" signal="toggled:on_radio_toggled"/>
+        </hbox>
+
+        <link label="Visit GTK Website" url="https://www.gtk.org" color="#3498db" visited-color="#9b59b6"/>
+
+        <menubar bg-color="#2c3e50" text-color="#ecf0f1" font="Sans 12">
+            <menu name="File">
+                <item label="New" icon="document-new" signal="activate:on_menu_activate"/>
+                <item label="Open" icon="document-open" signal="activate:on_menu_activate"/>
+                <separator/>
+                <check label="Auto-Save" active="true" signal="toggled:on_menu_activate"/>
+                <separator/>
+                <item label="Quit" icon="application-exit" signal="activate:on_menu_activate"/>
+            </menu>
+            <menu name="Edit">
+                <item label="Cut" icon="edit-cut" signal="activate:on_menu_activate"/>
+                <item label="Copy" icon="edit-copy" signal="activate:on_menu_activate"/>
+                <item label="Paste" icon="edit-paste" signal="activate:on_menu_activate"/>
+            </menu>
+        </menubar>
+
+        <entry placeholder-text="Type something..." width="300" height="30" bg-color="#ecf0f1" color="#2c3e50"/>
+
+    </vbox>
+</window>

@@ -1,0 +1,7 @@
+<window title="Test" resizable="true" modal="false" type="GTK_WINDOW_TOPLEVEL">
+    <hbox>
+        <button text="Test">
+            <label>Test</label>
+        </button>
+    </hbox>
+</window>
